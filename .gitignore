@@ -1,0 +1,28 @@
+# Operating system files
+.DS_Store
+
+# JavaScript dependencies and build files
+node_modules/
+dist/
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary application files
+uploads/
+temp/
+exports/
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
