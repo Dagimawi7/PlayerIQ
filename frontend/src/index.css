@@ -1,0 +1,22 @@
+/* Global style that applies to the entire app */
+
+:root { /* All elemnts can access what's defineed here through inheritance */
+  --color-surface: #121316; /* Reserved for background color */
+  --color-elevated: #1F1F23; /* Reserved forHeader, toobar, notes and report panels */
+  --color-primary: #F59E0B; /* Reserved for primary color for buttons, links, actions and important callouts */
+  --color-live: #4DE6AA; /* Reserved for active tracking and live processing stats  */
+  --color-text: #E3E2E6; /* Reserved forHeadings, labels, and any readble content */
+  --color-text-muted: #A1A1AA; /* Reserved for secondary text color */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif; 
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}

@@ -1,0 +1,15 @@
+header {
+    background-color: var(--color-elevated);
+    padding: 24px;
+}
+
+header h1 {
+    color: var(--color-primary);
+    font-size: 32px;
+}
+
+header p {
+    color: var(--color-text);
+    font-size: 16px;
+    margin-top: 8px;
+}
